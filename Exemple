@@ -1,0 +1,11 @@
+┌──(ad㉿localhost)-[~]
+└─$ ./ProjetMDP.sh        
+saisissez un mot de passe robuste: au moins 10 caractères, un chiffre et un caractère special
+123isep
+votre mot de passe a besoin d'un caractere special
+votre mot de passe a besoin de plus de caractères
+Voulez vous generer un mot de passe robuste ? o/n
+o
+cLpNtEwYF*
+tap enter to exit
+
